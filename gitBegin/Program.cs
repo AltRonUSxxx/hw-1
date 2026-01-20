@@ -23,6 +23,8 @@ namespace gitBegin
                 }
             }
             Console.WriteLine($"{age}!?, wow");
+            Console.WriteLine("Press any key to leave");
+            Console.ReadLine();
         }
     }
 }
