@@ -12,7 +12,16 @@ namespace gitBegin
         {
             Console.Write("Say ur name: ");
             string name = Console.ReadLine();
-            Console.WriteLine($"Okey, {name}");
+            Console.WriteLine($"Okey, {name}, how old are you?");
+            string age = "";
+            foreach (char k in Console.ReadLine())
+            {
+                if(Char.IsDigit(k))
+                {
+                    age += k;
+                }
+            }
+            Console.WriteLine($"{age}!?, wow");
         }
     }
 }
