@@ -10,6 +10,7 @@ namespace gitBegin
     {
         static void Main(string[] args)
         {
+            Console.WriteLine($"{DateTime.Now:D}");
             Console.Write("Say ur name: ");
             string name = Console.ReadLine();
             Console.WriteLine($"Okey, {name}, how old are you?");
