@@ -23,6 +23,7 @@ namespace gitBegin
                 }
             }
             Console.WriteLine($"{age}!?, wow");
+            Console.WriteLine($"That's means that u were born in {Convert.ToInt32(DateTime.Now.Year)-Convert.ToInt32(age)}");
         }
     }
 }
